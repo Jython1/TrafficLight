@@ -1,0 +1,63 @@
+# Qt Creator
+*.user
+*.user.*
+*.creator
+*.creator.user
+*.creator.user.*
+*.config
+*.includes
+*.files
+
+# CMake
+build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+*.cmake
+!CMakeLists.txt
+
+# Compiled files
+*.o
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.out
+*.app
+
+# Qt generated
+*.moc
+moc_*.cpp
+*.qmlc
+*.jsc
+*.qm
+*.qmltypes
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+*.autosave
+
+# macOS
+.DS_Store
+*.DS_Store
+
+# Windows
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.exp
